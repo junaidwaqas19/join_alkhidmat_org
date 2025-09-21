@@ -1,0 +1,112 @@
+/* ==== Header Start ==== */
+/* -- Top Navbar Start -- */
+.topNavFull {
+    background-color: #1a1e2d;
+}
+.topSocial {
+    float: right;
+}
+/* -- Main Menu Start -- */
+.mainNav {
+    background-color: #003c73;
+}
+.navBox ul li a, .navBox ul li a:focus, .navBox ul li a:hover {
+    color:#ffffff;
+    text-transform:uppercase;
+}
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+ul li a.dropdown-item {
+    color: #000000;
+}
+ul li a.dropdown-item:hover {
+    background-color: #003c73;
+    color: #ffffff;
+}
+/* -- Donate Button Sart -- */
+.donate-btn{
+    overflow: hidden;
+    color: #ffffff;
+    background: #dd0505;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1;
+    font-family: "Poppins", sans-serif;
+    padding: 22px 38px 22px 38px;
+    display: inline-block;
+    border-radius: 30px;
+    position: relative;
+    z-index: 1;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.4s ease-in-out;
+    text-decoration: none;
+}
+.donate-btn:hover {
+    overflow: hidden;
+    color: #ffffff;
+    background: #0056b3;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1;
+    font-family: "Poppins", sans-serif;
+    padding: 22px 38px 22px 38px;
+    display: inline-block;
+    border-radius: 30px;
+    position: relative;
+    z-index: 1;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.4s ease-in-out;
+    text-decoration: none;
+}
+/* -- Donate Button End -- */
+/* -- Mobile Menu Start  -- */
+.navbar-toggler {
+    background-color: #ffffff;
+
+}
+/*  */
+/* -- Main Menu End -- */
+/* ==== Header End ==== */
+/* == Footer Start == */
+footer {
+    padding-top: 100px;
+    color: #ffffff;
+}
+footer div .separateFooter {
+    border-bottom: 2px solid #252a3d;
+    padding-bottom: 30px;
+}
+footer h5 {
+    font-weight: bold;
+}
+footer ul {
+    margin: 0;
+    padding: 0;
+}
+.footerExtraNavBox {
+    float: right;
+}
+.footerExtraNavBox ul, footer ul {
+    list-style-type: none;
+}
+.footerExtraNavBox ul li {
+    display: inline-block;
+    margin-right: 11px;
+}
+.footerNavBox ul li a, footer ul li a {
+    text-decoration: none;
+}
+/* == Footer End == */
+/* == Media Query Start == */
+@media screen and (max-width: 990px) {
+    .topMblbtn {
+        display: none;
+    }
+    /* .navbar-nav {
+        background-color: #ffffff;
+    } */
+}
+/* == Media Query End == */
